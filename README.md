@@ -1,4 +1,6 @@
-# VỆ BINH SỐ
+# VỆ BINH SỐ | Vina Digital Guardian
+
+**English name:** Vina Digital Guardian
 
 Nền tảng học **an toàn số** dành cho học sinh khoảng **10–16 tuổi**, kết hợp trò chơi 3D, kịch bản nhập vai và bộ công cụ kiểm tra nội dung nghi ngờ giả mạo / lộ thông tin cá nhân.
 
