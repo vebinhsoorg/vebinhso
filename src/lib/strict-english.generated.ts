@@ -359,7 +359,7 @@ export const STRICT_ENGLISH_UI: Record<string, string> = {
   "Tắt chế độ": "Disable Mode",
   "Tỉ lệ đúng": "Accuracy Rate",
   "Tủ quần áo": "Wardrobe",
-  "VỆ BINH SỐ": "VINA DIGITAL GUARDIAN",
+  "VỆ BINH SỐ": "Vina Digital Guardian",
   "Vệ Binh Số": "Vina Digital Guardian",
   "XUYÊN THẤU": "TRANSPARENT",
   "Xanh dương": "Blue",
