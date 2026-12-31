@@ -15,10 +15,10 @@ export const Route = createFileRoute("/login")({
   }),
   component: LoginPage,
   head: () => ({ meta: [
-    { title: "Đăng nhập | VỆ BINH SỐ" },
-    { name: "description", content: "Đăng nhập hoặc tạo tài khoản VỆ BINH SỐ." },
-    { property: "og:title", content: "Đăng nhập | VỆ BINH SỐ" },
-    { property: "og:description", content: "Đăng nhập hoặc tạo tài khoản VỆ BINH SỐ." },
+    { title: "Vina Digital Guardian | Đăng nhập" },
+    { name: "description", content: "Đăng nhập hoặc tạo tài khoản Vina Digital Guardian." },
+    { property: "og:title", content: "Vina Digital Guardian | Đăng nhập" },
+    { property: "og:description", content: "Đăng nhập hoặc tạo tài khoản Vina Digital Guardian." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
   ] }),
@@ -144,7 +144,7 @@ function Login({ setView }: { setView: (v: View) => void }) {
     <>
       <div className="text-center mb-6">
         <div className="text-6xl mb-2">🏠</div>
-        <h1 className="text-3xl font-black">VỆ BINH SỐ</h1>
+        <h1 className="text-3xl font-black">{en ? "Vina Digital Guardian" : "VỆ BINH SỐ"}</h1>
         <p className="text-muted-foreground font-bold">{en ? "Sign in to continue" : "Đăng nhập để tiếp tục"}</p>
       </div>
       <div className="flex flex-col gap-3">
