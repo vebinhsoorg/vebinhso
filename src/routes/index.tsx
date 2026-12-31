@@ -35,9 +35,9 @@ import LoadingPercent from "@/components/LoadingPercent";
 export const Route = createFileRoute("/")({
   component: Home,
   head: () => ({ meta: [
-    { title: "VỆ BINH SỐ — Học kỹ năng số qua trò chơi" },
+    { title: "VỆ BINH SỐ | Vina Digital Guardian" },
     { name: "description", content: "Học an toàn và năng lực số qua trò chơi, tình huống tương tác và lớp học." },
-    { property: "og:title", content: "VỆ BINH SỐ — Học kỹ năng số qua trò chơi" },
+    { property: "og:title", content: "VỆ BINH SỐ | Vina Digital Guardian" },
     { property: "og:description", content: "Học an toàn và năng lực số qua trò chơi, tình huống tương tác và lớp học." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
