@@ -35,9 +35,9 @@ import LoadingPercent from "@/components/LoadingPercent";
 export const Route = createFileRoute("/")({
   component: Home,
   head: () => ({ meta: [
-    { title: "VỆ BINH SỐ | Vina Digital Guardian" },
+    { title: "Vina Digital Guardian | VỆ BINH SỐ" },
     { name: "description", content: "Học an toàn và năng lực số qua trò chơi, tình huống tương tác và lớp học." },
-    { property: "og:title", content: "VỆ BINH SỐ | Vina Digital Guardian" },
+    { property: "og:title", content: "Vina Digital Guardian | VỆ BINH SỐ" },
     { property: "og:description", content: "Học an toàn và năng lực số qua trò chơi, tình huống tương tác và lớp học." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
@@ -531,7 +531,7 @@ function Home() {
           >
              <h3 className="text-xl font-black mb-3 text-rose-700">💗 {en ? "Experience survey" : "Khảo sát trải nghiệm"}</h3>
             <p className="text-sm font-bold text-rose-700 leading-relaxed mb-4">
-               {en ? "💗 Thank you for playing VỆ BINH SỐ. Please complete this survey to help us understand and improve your experience." : "💗 Cảm ơn bạn vì đã trải nghiệm trò chơi Vệ Binh Số. Bạn vui lòng điền khảo sát để chúng mình hiểu rõ hơn về quá trình trải nghiệm trò chơi của bạn nhé!"}
+               {en ? "💗 Thank you for playing Vina Digital Guardian. Please complete this survey to help us understand and improve your experience." : "💗 Cảm ơn bạn vì đã trải nghiệm trò chơi Vệ Binh Số. Bạn vui lòng điền khảo sát để chúng mình hiểu rõ hơn về quá trình trải nghiệm trò chơi của bạn nhé!"}
             </p>
             <a
               href="https://byvn.net/UijV"
