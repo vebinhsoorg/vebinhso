@@ -1,7 +1,6 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { GameLayout } from "@/components/GameLayout";
 import { useState } from "react";
-import { lovable } from "@/integrations/lovable";
 import { signInWithPassword, signUpWithPassword } from "@/lib/auth";
 import { supabase } from "@/integrations/supabase/client";
 import { PasswordChecklist } from "@/components/PasswordChecklist";
@@ -91,10 +90,16 @@ function GoogleButton() {
   const handle = async () => {
     setBusy(true);
     const cb = `${window.location.origin}/auth/callback${next !== "/" ? `?next=${encodeURIComponent(next)}` : ""}`;
-    const r = await lovable.auth.signInWithOAuth("google", { redirect_uri: cb });
-    if (r.error) {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: {
+        redirectTo: cb,
+        queryParams: { prompt: "select_account" },
+      },
+    });
+    if (error) {
       setBusy(false);
-      alert((en ? "Google sign-in error: " : "Lỗi đăng nhập Google: ") + (r.error.message || (en ? "unknown" : "không rõ")));
+      alert((en ? "Google sign-in error: " : "Lỗi đăng nhập Google: ") + (error.message || (en ? "unknown" : "không rõ")));
     }
   };
 
