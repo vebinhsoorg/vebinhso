@@ -26,6 +26,6 @@ export default defineConfig({
     server: { entry: "server" },
   },
   vite: {
-    plugins: [mcpPlugin(), stripTsdSourceFrom3D],
+    plugins: [...(process.env.VERCEL ? [] : [mcpPlugin()]), stripTsdSourceFrom3D],
   },
 });
