@@ -26,6 +26,13 @@ export default defineConfig({
     server: { entry: "server" },
   },
   vite: {
+    // The Lovable MCP package contains a Cloudflare-only dynamic import.
+    // Keep it external so Vercel's Node build does not try to resolve it.
+    build: {
+      rollupOptions: {
+        external: ["cloudflare:workers"],
+      },
+    },
     plugins: [mcpPlugin(), stripTsdSourceFrom3D],
   },
 });
