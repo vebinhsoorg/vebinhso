@@ -4,6 +4,8 @@
 // generator: the committed TanStack MCP route files are the runtime handlers.
 // Keeping the generator enabled in Lovable preserves automatic route generation.
 
+import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+
 const isVercel = !!process.env.VERCEL;
 const mcpPlugins = isVercel
   ? []
@@ -15,13 +17,11 @@ const stripTsdSourceFrom3D = {
   name: "strip-tsd-source-3d",
   enforce: "pre" as const,
   transform(code: string, id: string) {
-    if (!/\\.[jt]sx(\\?|$)/.test(id) || !code.includes("data-tsd-source")) return null;
-    if (!/@react-three|\\/src\\/game\\//.test(code + id)) return null;
+    if (!/\.[jt]sx(\?|$)/.test(id) || !code.includes("data-tsd-source")) return null;
+    if (!/@react-three|\/src\/game\//.test(code + id)) return null;
     return { code: code.replace(/ data-tsd-source="[^"]*"/g, ""), map: null };
   },
 };
-
-import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
   tanstackStart: {
